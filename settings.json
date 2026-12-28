@@ -8,8 +8,8 @@
   "server": {
     "ip": "zaki29293.aternos.me",
     "port": 48477,
-    "version": "1.20.4",
-    "try-creative": false
+    "version": "1.26.4.1",
+    "GeyserMCtry-creative": false
   },
   "position": {
     "enabled": true,
