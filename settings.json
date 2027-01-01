@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "zaki29293.aternos.me",
-    "port": 48732,
+    "ip": "algcraft18.play.hosting",
+    "port": 25908,
     "version": "1.20.1",
     "GeyserMCtry-creative": false
   },
